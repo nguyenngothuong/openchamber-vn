@@ -1,0 +1,188 @@
+# OpenCode Zen
+
+Danh sách models đã được test và verify bởi team OpenCode.
+
+## Tổng quan
+
+**OpenCode Zen** là một AI gateway cung cấp danh sách các models đã được kiểm tra và xác nhận hoạt động tốt với OpenCode. Đây là lựa chọn khuyến nghị cho người mới bắt đầu.
+
+> OpenCode Zen hoạt động như bất kỳ provider nào khác và **hoàn toàn tùy chọn** - bạn không bắt buộc phải sử dụng nó.
+
+---
+
+## Tại sao cần Zen?
+
+Có rất nhiều models ngoài kia nhưng chỉ một số ít hoạt động tốt như coding agents. Ngoài ra, các providers được cấu hình rất khác nhau, dẫn đến performance và quality khác nhau.
+
+Team OpenCode đã:
+
+1. **Test** một nhóm models chọn lọc và làm việc với các teams để tìm cách chạy tốt nhất
+2. **Làm việc với providers** để đảm bảo models được serve đúng cách
+3. **Benchmark** combination model/provider để đưa ra danh sách khuyến nghị
+
+---
+
+## Cách sử dụng
+
+### Bước 1: Đăng ký và lấy API key
+
+1. Truy cập **[opencode.ai/auth](https://opencode.ai/auth)**
+2. Đăng nhập, thêm thông tin thanh toán
+3. Copy API key của bạn
+
+### Bước 2: Kết nối trong OpenCode
+
+```bash
+/connect
+```
+
+Chọn **OpenCode Zen** và paste API key.
+
+### Bước 3: Chọn model
+
+```bash
+/models
+```
+
+Xem danh sách models được khuyến nghị.
+
+---
+
+## Danh sách Models
+
+### Models miễn phí (Free)
+
+| Model | Mô tả |
+|-------|-------|
+| **GPT 5 Nano** | Model nhẹ, phù hợp tasks đơn giản |
+| **GLM 4.7 Free** | Model từ Z.AI, free trong thời gian beta |
+| **Kimi K2.5 Free** | Model từ Moonshot, free trong beta |
+| **MiniMax M2.1 Free** | Model từ MiniMax, free trong beta |
+| **Big Pickle** | Stealth model, free trong thời gian test |
+
+### Claude Models
+
+| Model | Input/1M tokens | Output/1M tokens |
+|-------|-----------------|------------------|
+| Claude Sonnet 4.5 | $3.00 | $15.00 |
+| Claude Sonnet 4 | $3.00 | $15.00 |
+| Claude Haiku 4.5 | $1.00 | $5.00 |
+| Claude Haiku 3.5 | $0.80 | $4.00 |
+| Claude Opus 4.5 | $5.00 | $25.00 |
+| Claude Opus 4.1 | $15.00 | $75.00 |
+
+### GPT Models
+
+| Model | Input/1M tokens | Output/1M tokens |
+|-------|-----------------|------------------|
+| GPT 5.2 | $1.75 | $14.00 |
+| GPT 5.2 Codex | $1.75 | $14.00 |
+| GPT 5.1 | $1.07 | $8.50 |
+| GPT 5.1 Codex | $1.07 | $8.50 |
+| GPT 5 | $1.07 | $8.50 |
+| GPT 5 Codex | $1.07 | $8.50 |
+
+### Gemini Models
+
+| Model | Input/1M tokens | Output/1M tokens |
+|-------|-----------------|------------------|
+| Gemini 3 Pro | $2.00 | $12.00 |
+| Gemini 3 Flash | $0.50 | $3.00 |
+
+### Other Models
+
+| Model | Input/1M tokens | Output/1M tokens |
+|-------|-----------------|------------------|
+| MiniMax M2.1 | $0.30 | $1.20 |
+| GLM 4.7 | $0.60 | $2.20 |
+| GLM 4.6 | $0.60 | $2.20 |
+| Kimi K2.5 | $0.60 | $3.00 |
+| Kimi K2 Thinking | $0.40 | $2.50 |
+| Kimi K2 | $0.40 | $2.50 |
+| Qwen3 Coder 480B | $0.45 | $1.50 |
+
+---
+
+## Pricing & Billing
+
+### Pay-as-you-go
+
+Bạn được tính phí theo từng request. Thêm credits vào account khi cần.
+
+### Auto-reload
+
+Nếu balance xuống dưới $5, Zen sẽ tự động reload $20. Bạn có thể thay đổi hoặc tắt auto-reload.
+
+### Monthly limits
+
+Bạn có thể set monthly usage limit cho workspace và từng member.
+
+---
+
+## Privacy
+
+Tất cả models được host tại US. Các providers tuân theo **zero-retention policy** và không sử dụng data của bạn để train models.
+
+**Ngoại lệ:**
+- Free models (Big Pickle, GLM 4.7 Free, Kimi K2.5 Free, MiniMax M2.1 Free): Data có thể được dùng để improve model trong thời gian free
+- OpenAI APIs: Requests được giữ 30 ngày theo OpenAI Data Policies
+- Anthropic APIs: Requests được giữ 30 ngày theo Anthropic Data Policies
+
+---
+
+## Cho Teams
+
+Zen hoạt động tốt cho teams. Bạn có thể:
+
+- **Invite teammates** và assign roles (Admin, Member)
+- **Set spending limits** cho từng member
+- **Enable/disable models** cho workspace
+- **Bring your own key** - sử dụng OpenAI/Anthropic API key riêng
+
+> Workspaces hiện tại **miễn phí** cho teams trong beta.
+
+---
+
+## API Endpoints
+
+Bạn cũng có thể truy cập models qua API endpoints:
+
+| Model | Endpoint |
+|-------|----------|
+| GPT models | `https://opencode.ai/zen/v1/responses` |
+| Claude models | `https://opencode.ai/zen/v1/messages` |
+| Gemini models | `https://opencode.ai/zen/v1/models/gemini-*` |
+| Other models | `https://opencode.ai/zen/v1/chat/completions` |
+
+Lấy full list models:
+```
+https://opencode.ai/zen/v1/models
+```
+
+---
+
+## Tips
+
+### Bắt đầu với free models
+
+Nếu bạn mới bắt đầu, thử các free models trước:
+- **GPT 5 Nano** cho tasks đơn giản
+- **Kimi K2.5 Free** hoặc **GLM 4.7 Free** cho coding
+
+### Chọn model phù hợp
+
+- **Quick tasks**: Claude Haiku 4.5, GPT 5 Nano
+- **Daily coding**: Claude Sonnet 4, Kimi K2.5, Qwen3 Coder
+- **Complex analysis**: Claude Opus 4.5, GPT 5.2 Codex
+
+### Sử dụng cached reads
+
+Nhiều models hỗ trợ **cached reads** với giá rẻ hơn 90%. Điều này tự động được apply khi có thể.
+
+---
+
+## Tham khảo
+
+- [Docs chính thức: Zen](https://opencode.ai/docs/zen/)
+- [Docs chính thức: Providers](https://opencode.ai/docs/providers/)
+- [OpenCode Zen Dashboard](https://opencode.ai/auth)

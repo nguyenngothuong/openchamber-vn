@@ -1,0 +1,9 @@
+export { Hero } from './Hero';
+export { PricingTabs } from './PricingTabs';
+export { FAQ } from './FAQ';
+export { WhyUs } from './WhyUs';
+export { GLMPromo } from './GLMPromo';
+export { FinalCTA } from './FinalCTA';
+export { CheckoutForm } from './CheckoutForm';
+export { PaymentQR } from './PaymentQR';
+export { OrderStatus } from './OrderStatus';

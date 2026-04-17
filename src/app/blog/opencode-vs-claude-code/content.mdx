@@ -1,0 +1,133 @@
+# OpenCode vs Claude Code - Nên chọn AI coding assistant nào?
+
+Bạn đang phân vân giữa **OpenCode** và **Claude Code**? Đây là câu hỏi mà nhiều developer Việt Nam đang đặt ra khi muốn tích hợp AI vào workflow lập trình.
+
+Cả hai đều là công cụ AI coding assistant mạnh mẽ, nhưng **triết lý thiết kế hoàn toàn khác nhau**. Bài viết này sẽ giúp bạn hiểu rõ điểm mạnh/yếu của từng công cụ để đưa ra quyết định phù hợp.
+
+<AffiliateBox variant="compact" />
+
+---
+
+## So sánh tổng quan
+
+| Tiêu chí | OpenCode | Claude Code |
+|----------|----------|-------------|
+| **Giá** | Miễn phí (trả phí API AI) | Miễn phí (cần Claude account) |
+| **License** | Open Source (MIT) | Proprietary (Claude) |
+| **Nền tảng** | CLI, Desktop, VS Code, Web | VS Code Extension, Web Editor |
+| **AI Providers** | Anthropic, OpenAI, Google, AWS, Ollama... | Chỉ Anthropic (Claude) |
+
+---
+
+## Chi tiết tính năng
+
+### 🤖 AI Models & Flexibility
+
+| Tính năng | OpenCode | Claude Code |
+|-----------|----------|-------------|
+| **Multi-Provider** | ✅ Hỗ trợ nhiều provider | ❌ Chỉ Anthropic |
+| **Model lựa chọn** | Claude, GPT-4, Gemini, LLMs local | Claude Sonnet, Opus, Haiku |
+| **Local LLM Support** | ✅ Ollama, LM Studio, etc. | ❌ Cloud only |
+| **Self-Hostable** | ✅ Có thể self-host | ❌ Không hỗ trợ |
+
+**Điểm khác biệt lớn nhất**: OpenCode cho phép bạn sử dụng bất kỳ AI provider nào - từ OpenAI, Google Gemini đến các LLM chạy local như Ollama. Claude Code bị giới hạn trong ecosystem của Anthropic.
+
+### 🔒 Privacy & Security
+
+| Tính năng | OpenCode | Claude Code |
+|-----------|----------|-------------|
+| **Chạy offline** | ✅ Có thể chạy hoàn toàn offline | ❌ Cần internet |
+| **Data privacy** | ✅ Data ở local | ❌ Gửi tới Anthropic |
+| **Air-gapped env** | ✅ Hỗ trợ | ❌ Không hỗ trợ |
+| **Authentication** | OAuth, API Keys, Custom | Chỉ Claude account |
+
+**Quan trọng cho enterprise**: Nếu bạn làm việc với dữ liệu nhạy cảm hoặc cần compliance nghiêm ngặt, OpenCode với khả năng chạy local LLM là lựa chọn an toàn hơn.
+
+### 🛠️ Developer Experience
+
+| Tính năng | OpenCode | Claude Code |
+|-----------|----------|-------------|
+| **CLI Native** | ✅ Giao diện chính | ⚠️ Web-first |
+| **Desktop App** | ✅ Tauri-based | ⚠️ Web editor |
+| **Terminal Integration** | ✅ Native | ❌ Không có |
+| **Custom Agents** | ✅ Build agents riêng | ⚠️ Hạn chế |
+| **Plugin System** | ✅ Mở rộng được | ⚠️ Hạn chế |
+| **Custom Themes** | ✅ Có | ⚠️ Hạn chế |
+
+### 📊 Core Features (Tương đương)
+
+Cả hai đều có:
+- ✅ Web Search
+- ✅ File Watching
+- ✅ Session Management
+- ✅ Diff Rendering
+- ✅ Code Syntax Highlighting
+- ✅ Markdown Rendering
+- ✅ Streaming Responses
+
+### 👥 Target Users
+
+| | OpenCode | Claude Code |
+|-|----------|-------------|
+| **Đối tượng** | Advanced users, DevOps, Enterprise | General developers |
+| **Learning curve** | 📈 Cao hơn (CLI-first) | 📉 Dễ hơn (VS Code extension) |
+| **Community** | Open source community | Claude ecosystem |
+| **Support** | GitHub Issues | Anthropic Support |
+
+---
+
+## Khi nào nên dùng OpenCode?
+
+OpenCode là lựa chọn tốt nếu bạn:
+
+- **Cần toàn quyền kiểm soát**: Muốn customize mọi thứ, từ AI provider đến workflow
+- **Làm việc với nhiều AI providers**: Dự án cần GPT-4 cho task này, Claude cho task khác
+- **Quan tâm đến privacy**: Cần chạy local LLM, không muốn data ra ngoài
+- **Thích CLI/Terminal workflows**: Power user ưa thích command line
+- **Enterprise/Air-gapped**: Môi trường cần self-host, không có internet
+- **Muốn đóng góp open source**: Tham gia phát triển, tạo plugins
+- **Cần custom agents**: Xây dựng AI agents cho use case riêng
+
+---
+
+## Khi nào nên dùng Claude Code?
+
+Claude Code phù hợp nếu bạn:
+
+- **Muốn dùng ngay**: Setup đơn giản, không cần config phức tạp
+- **Chỉ dùng VS Code**: IDE chính là VS Code, không cần CLI
+- **Hài lòng với Claude models**: Không cần GPT hay Gemini
+- **Cần official support**: Muốn support trực tiếp từ Anthropic
+- **Thích web-based editor**: Làm việc qua browser
+- **Muốn features mới nhất**: Claude Code có features mới của Claude trước
+
+---
+
+## Key Differentiators
+
+| Khía cạnh | OpenCode | Claude Code |
+|-----------|----------|-------------|
+| **Freedom** | 🔓 Open source - sửa gì cũng được | 🔒 Proprietary - giới hạn |
+| **Flexibility** | 🎛️ Cấu hình cao | 🎨 Ít options |
+| **Privacy** | 🏠 Chạy offline được | ☁️ Phụ thuộc cloud |
+| **Integration** | 🔌 Plugin system, API-first | 🔌 VS Code extension |
+| **Learning** | 📚 Cần setup nhiều hơn | 🚀 Dùng ngay |
+
+<AffiliateBox />
+
+---
+
+## Kết luận
+
+**Không có công cụ nào "tốt hơn" - chỉ có công cụ phù hợp hơn với nhu cầu của bạn.**
+
+- Chọn **OpenCode** nếu bạn cần **flexibility, privacy, và customization**
+- Chọn **Claude Code** nếu bạn cần **simplicity và official support**
+
+Với nhiều developer Việt Nam, đặc biệt là những ai làm việc với enterprise clients có yêu cầu bảo mật cao, **OpenCode** với khả năng chạy local LLM là điểm cộng rất lớn.
+
+Còn nếu bạn mới bắt đầu với AI coding assistant và muốn trải nghiệm nhanh, **Claude Code** là cách dễ nhất để bắt đầu.
+
+---
+
+*Bạn đã thử OpenCode chưa? Cài đặt ngay với hướng dẫn tại [opencode.vn/docs/getting-started](/docs/getting-started)!*

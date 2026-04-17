@@ -1,0 +1,39 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0a"/>
+      <stop offset="100%" style="stop-color:#1a1a2e"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F1ECEC"/>
+      <stop offset="100%" style="stop-color:#a8a8a8"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  
+  <!-- Border accent -->
+  <rect x="0" y="620" width="1200" height="10" fill="url(#brand)"/>
+  
+  <!-- Lightning emoji -->
+  <text x="100" y="280" font-size="120">⚡</text>
+  
+  <!-- Title -->
+  <text x="260" y="240" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="bold" fill="white">OpenCode</text>
+  <text x="590" y="240" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="bold" fill="#F1ECEC">.io.vn</text>
+  
+  <!-- Subtitle -->
+  <text x="260" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="36" fill="#a1a1aa">Cộng đồng OpenCode Việt Nam</text>
+  
+  <!-- Description -->
+  <text x="100" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="28" fill="#71717a">AI Coding Agent mã nguồn mở • Multi-provider • Custom Skills</text>
+  <text x="100" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="28" fill="#71717a">Hướng dẫn tiếng Việt đầy đủ • Docs • Blog • Tài nguyên</text>
+  
+  <!-- Stats -->
+  <text x="100" y="560" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#F1ECEC">📚 18+ Trang Docs</text>
+  <text x="350" y="560" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#52525b">•</text>
+  <text x="380" y="560" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#a1a1aa">🇻🇳 100% Tiếng Việt</text>
+  <text x="620" y="560" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#52525b">•</text>
+  <text x="650" y="560" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#a1a1aa">🆓 Miễn phí</text>
+</svg>

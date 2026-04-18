@@ -1,7 +1,7 @@
 # Task: PAGE-002 - Trang /bang-gia (3 pricing cards)
 
 ## Metadata
-- Status: pending
+- Status: in-progress
 - Estimate: 40m
 - Phase: 3
 - Depends on: SETUP-003

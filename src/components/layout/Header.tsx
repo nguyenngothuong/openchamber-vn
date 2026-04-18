@@ -6,11 +6,10 @@ import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
-  { href: "/", label: "Trang chủ" },
-  { href: "/docs", label: "Tài liệu" },
-  { href: "/ai-store", label: "AI Store" },
+  { href: "/dich-vu", label: "Dịch vụ" },
+  { href: "/bang-gia", label: "Bảng giá" },
   { href: "/blog", label: "Blog" },
-  { href: "/tai-nguyen", label: "Tài nguyên" },
+  { href: "/ve-chung-toi", label: "Về chúng tôi" },
 ];
 
 export function Header() {
@@ -23,8 +22,8 @@ export function Header() {
           <div className="w-8 h-8 md:w-9 md:h-9 rounded-lg bg-gradient-to-br from-zinc-700 to-zinc-800 border border-zinc-600 flex items-center justify-center">
             <span className="text-lg md:text-xl">⚡</span>
           </div>
-          <span className="text-lg md:text-xl font-bold text-[#F1ECEC]">OpenCode</span>
-          <span className="text-[10px] md:text-xs text-zinc-500 font-medium">.io.vn</span>
+          <span className="text-lg md:text-xl font-bold text-[#F1ECEC]">OpenChamber</span>
+          <span className="text-[10px] md:text-xs text-zinc-500 font-medium">.vn</span>
         </Link>
         
         {/* Desktop nav */}
@@ -47,8 +46,8 @@ export function Header() {
             size="sm"
             className="hidden sm:flex bg-[#F1ECEC] hover:bg-white text-zinc-900 text-sm font-semibold"
           >
-            <Link href="/docs/cai-dat">
-              Bắt đầu ngay
+            <Link href="/lien-he">
+              Liên hệ tư vấn
             </Link>
           </Button>
 

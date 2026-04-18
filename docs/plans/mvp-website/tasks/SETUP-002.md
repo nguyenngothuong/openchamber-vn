@@ -45,3 +45,27 @@ Adapt `globals.css` từ base code - đổi brand color từ `#F1ECEC`/dark them
 bun run dev
 # Mở localhost:3000 → thấy brand color mới
 ```
+
+## Execution Result
+
+### Status: ✅ COMPLETED
+- Executed at: 2026-04-17
+- Duration: ~10m
+
+### Files Modified
+| File | Action | Changes |
+|------|--------|---------|
+| `src/app/globals.css` | modified | Brand colors, theme tokens, body styles, scrollbar |
+
+### Changes Summary
+1. **Brand Colors** - Already present (blue #3b82f6 spectrum), kept intact
+2. **`:root` (Light mode)** - Updated primary to brand blue `oklch(0.546 0.245 262.881)`, accent to brand-100, ring to brand-500
+3. **`.dark` mode** - Updated primary to brand-500 (instead of white), accent to dark blue, ring to brand-500
+4. **Body text** - Added `font-size: 18px; line-height: 1.7`
+5. **Scrollbar** - Changed from dark (#0a0a0a/#333) to light theme (#f1f5f9/#cbd5e1)
+
+### Notes
+- OKLCH color system preserved
+- Font Inter + JetBrains Mono unchanged
+- Both light (default) and dark modes now use consistent brand blue
+- shadcn/ui tokens properly mapped to brand colors

@@ -2,23 +2,23 @@ import Link from "next/link";
 import { Github, Youtube, Facebook } from "lucide-react";
 
 const quickLinks = [
-  { href: "/", label: "Trang chủ" },
-  { href: "/docs", label: "Tài liệu" },
+  { href: "/dich-vu", label: "Dịch vụ" },
+  { href: "/bang-gia", label: "Bảng giá" },
   { href: "/blog", label: "Blog" },
-  { href: "/tai-nguyen", label: "Tài nguyên" },
+  { href: "/lien-he", label: "Liên hệ" },
 ];
 
-const communityLinks = [
-  { href: "https://www.facebook.com/groups/opencode.io.vn", label: "Facebook Group" },
-  { href: "https://www.youtube.com/@nguyenngothuong", label: "YouTube" },
-  { href: "https://github.com/anomalyco/opencode", label: "GitHub" },
-  { href: "#", label: "Discord (Coming soon)" },
+const supportLinks = [
+  { href: "/ho-tro", label: "Hỗ trợ" },
+  { href: "/dieu-khoan", label: "Điều khoản sử dụng" },
+  { href: "/bao-mat", label: "Chính sách bảo mật" },
+  { href: "/faq", label: "Câu hỏi thường gặp" },
 ];
 
 const socialLinks = [
-  { icon: Github, href: "https://github.com/anomalyco/opencode", label: "GitHub" },
-  { icon: Youtube, href: "https://www.youtube.com/@nguyenngothuong", label: "YouTube" },
-  { icon: Facebook, href: "https://www.facebook.com/groups/opencode.io.vn", label: "Facebook" },
+  { icon: Github, href: "https://github.com/openchamber-vn", label: "GitHub" },
+  { icon: Youtube, href: "https://youtube.com/@openchamber", label: "YouTube" },
+  { icon: Facebook, href: "https://facebook.com/openchamber.vn", label: "Facebook" },
 ];
 
 export function Footer() {
@@ -32,11 +32,11 @@ export function Footer() {
               <div className="w-8 h-8 md:w-9 md:h-9 rounded-lg bg-gradient-to-br from-zinc-700 to-zinc-800 border border-zinc-600 flex items-center justify-center">
                 <span className="text-lg md:text-xl">⚡</span>
               </div>
-              <span className="text-lg md:text-xl font-bold text-[#F1ECEC]">OpenCode</span>
-              <span className="text-xs text-zinc-500 font-medium">.io.vn</span>
+              <span className="text-lg md:text-xl font-bold text-[#F1ECEC]">OpenChamber</span>
+              <span className="text-xs text-zinc-500 font-medium">.vn</span>
             </div>
             <p className="text-xs md:text-sm text-gray-400">
-              Cộng đồng OpenCode Việt Nam. AI Coding Agent cho người Việt.
+              Giải pháp AI Automation & Setup cho doanh nghiệp Việt.
             </p>
             {/* Social Icons */}
             <div className="flex items-center gap-3 pt-2">
@@ -69,16 +69,14 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Community */}
+          {/* Support */}
           <div>
-            <h4 className="font-semibold mb-3 md:mb-4 text-sm md:text-base text-[#F1ECEC]">Cộng đồng</h4>
+            <h4 className="font-semibold mb-3 md:mb-4 text-sm md:text-base text-[#F1ECEC]">Hỗ trợ</h4>
             <ul className="space-y-2 text-xs md:text-sm text-gray-400">
-              {communityLinks.map((link) => (
+              {supportLinks.map((link) => (
                 <li key={link.label}>
                   <Link 
                     href={link.href} 
-                    target={link.href.startsWith("http") ? "_blank" : undefined}
-                    rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
                     className="hover:text-[#F1ECEC] transition-colors"
                   >
                     {link.label}
@@ -88,23 +86,23 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Resources */}
+          {/* Dịch vụ AI */}
           <div>
-            <h4 className="font-semibold mb-3 md:mb-4 text-sm md:text-base text-[#F1ECEC]">Tài nguyên</h4>
+            <h4 className="font-semibold mb-3 md:mb-4 text-sm md:text-base text-[#F1ECEC]">Dịch vụ AI</h4>
             <ul className="space-y-2 text-xs md:text-sm text-gray-400">
               <li>
-                <Link href="https://github.com/nguyenngothuong/opencode-docs-vi" target="_blank" rel="noopener noreferrer" className="hover:text-[#F1ECEC] transition-colors">
-                  Tài liệu tiếng Việt
+                <Link href="/dich-vu#ai-agents" className="hover:text-[#F1ECEC] transition-colors">
+                  AI Agents Setup
                 </Link>
               </li>
               <li>
-                <Link href="https://opencode.ai" target="_blank" rel="noopener noreferrer" className="hover:text-[#F1ECEC] transition-colors">
-                  OpenCode Official
+                <Link href="/dich-vu#automation" className="hover:text-[#F1ECEC] transition-colors">
+                  Workflow Automation
                 </Link>
               </li>
               <li>
-                <Link href="https://github.com/anomalyco/opencode/releases" target="_blank" rel="noopener noreferrer" className="hover:text-[#F1ECEC] transition-colors">
-                  Download
+                <Link href="/dich-vu#consulting" className="hover:text-[#F1ECEC] transition-colors">
+                  Tư vấn chuyển đổi số
                 </Link>
               </li>
             </ul>
@@ -113,7 +111,7 @@ export function Footer() {
 
         <div className="border-t border-white/10 mt-6 md:mt-8 pt-6 md:pt-8 text-center">
           <p className="text-xs md:text-sm text-gray-500">
-            © 2026 OpenCode Vietnam. Built with ❤️ for Vietnamese developers.
+            © {new Date().getFullYear()} OpenChamber.vn. Powered by Diginno.
           </p>
         </div>
       </div>

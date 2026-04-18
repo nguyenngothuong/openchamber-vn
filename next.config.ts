@@ -3,12 +3,11 @@ import createMDX from "@next/mdx";
 
 const nextConfig: NextConfig = {
   pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
-  output: "export", // Static export for Cloudflare Pages
+  // Vercel handles SSR automatically - no static export needed
   images: {
-    unoptimized: true, // Required for static export
+    // Vercel supports image optimization out of the box
+    formats: ["image/avif", "image/webp"],
   },
-  // Trailing slash for Cloudflare Pages compatibility
-  trailingSlash: true,
 };
 
 const withMDX = createMDX({

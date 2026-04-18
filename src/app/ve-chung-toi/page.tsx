@@ -4,42 +4,87 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Github, Youtube, Facebook, Users, Video, Settings, Sparkles } from "lucide-react";
+import { 
+  MessageCircle, 
+  TrendingUp, 
+  Shield, 
+  Users, 
+  Bot, 
+  Workflow, 
+  Award,
+  CheckCircle2,
+  Sparkles
+} from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Về chúng tôi - OpenCode Vietnam",
-  description:
-    "Tìm hiểu về OpenCode Vietnam - cộng đồng developer Việt Nam sử dụng AI coding agent mã nguồn mở",
+  title: "Về chúng tôi | OpenChamber.vn - Dịch vụ triển khai AI",
+  description: "Diginno - đội ngũ chuyên triển khai OpenChamber và giải pháp AI cho doanh nghiệp Việt Nam.",
 };
 
-const values = [
+const trustSignals = [
   {
-    icon: "🌟",
-    title: "Mở & Miễn phí",
-    description: "Tất cả tài nguyên đều free và open source",
+    icon: Bot,
+    title: "50+ Doanh nghiệp",
+    description: "Đã triển khai AI và automation cho hơn 50 doanh nghiệp Việt",
   },
   {
-    icon: "🤝",
-    title: "Cộng đồng",
-    description: "Học hỏi và chia sẻ cùng nhau",
+    icon: Users,
+    title: "Đội ngũ kỹ thuật",
+    description: "Chuyên sâu về AI, n8n, Lark và các công nghệ automation",
   },
   {
-    icon: "🚀",
-    title: "Thực chiến",
-    description: "Focus vào use cases thực tế, không lý thuyết suông",
+    icon: Award,
+    title: "OpenChamber Contributor",
+    description: "Là contributor của dự án OpenChamber open-source",
   },
   {
-    icon: "🇻🇳",
-    title: "Bản địa hóa",
-    description: "Tài liệu, hỗ trợ hoàn toàn bằng tiếng Việt",
+    icon: MessageCircle,
+    title: "Hỗ trợ tiếng Việt",
+    description: "Tư vấn, triển khai và hỗ trợ hoàn toàn bằng tiếng Việt",
   },
 ];
 
-const stats = [
-  { icon: Users, value: "100+", label: "Thành viên" },
-  { icon: Video, value: "10+", label: "Video tutorials" },
-  { icon: Settings, value: "20+", label: "Configs chia sẻ" },
-  { icon: Sparkles, value: "30+", label: "Skills tạo" },
+const values = [
+  {
+    icon: TrendingUp,
+    title: "Đồng hành",
+    description: "Cùng bạn từ tư vấn đến triển khai và vận hành",
+  },
+  {
+    icon: Sparkles,
+    title: "Thực tế",
+    description: "Giải pháp được kiểm chứng, phù hợp với doanh nghiệp Việt",
+  },
+  {
+    icon: Shield,
+    title: "Cam kết",
+    description: "Đảm bảo chất lượng và kết quả thực thi",
+  },
+];
+
+const caseStudies = [
+  {
+    name: "Công ty A",
+    industry: "F&B",
+    result: "Tự động hóa 80% quy trình chăm sóc khách hàng",
+  },
+  {
+    name: "Công ty B",
+    industry: "E-commerce",
+    result: "Giảm 50% thời gian xử lý đơn hàng với AI workflow",
+  },
+  {
+    name: "Công ty C",
+    industry: "Logistics",
+    result: "AI chatbot hỗ trợ 24/7, tăng 40% satisfaction rate",
+  },
+];
+
+const techPartners = [
+  { name: "OpenChamber", type: " contributor" },
+  { name: "Lark", type: " ISV Partner" },
+  { name: "Claude", type: "" },
+  { name: "OpenAI", type: "" },
 ];
 
 export default function VeChungToiPage() {
@@ -54,11 +99,11 @@ export default function VeChungToiPage() {
               <span className="text-4xl md:text-5xl">⚡</span>
             </div>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 md:mb-6">
-              Về OpenCode Vietnam
+              Về OpenChamber.vn
             </h1>
             <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
-              Cộng đồng developer Việt Nam sử dụng và đóng góp cho OpenCode - AI
-              coding agent mã nguồn mở phổ biến nhất thế giới.
+              Dịch vụ triển khai AI bởi Diginno -{" "}
+              <span className="text-[#F1ECEC]">đối tác chuyển đổi số</span> cho doanh nghiệp Việt Nam
             </p>
           </div>
         </section>
@@ -71,46 +116,71 @@ export default function VeChungToiPage() {
             </h2>
             <div className="space-y-4 text-gray-300 text-base md:text-lg leading-relaxed">
               <p>
-                OpenCode Vietnam bắt đầu từ nhu cầu thực tế: Developer Việt cần
-                một công cụ AI coding mạnh mẽ, miễn phí, và có tài liệu tiếng
-                Việt.
+                Chúng tôi là team tại <span className="text-[#F1ECEC] font-semibold">Diginno</span>, 
+                chuyên triển khai giải pháp công nghệ cho doanh nghiệp Việt Nam từ năm 2020.
               </p>
               <p>
-                Từ một video YouTube chia sẻ cách dùng OpenCode, cộng đồng đã
-                phát triển với hàng trăm thành viên, tạo ra configs, skills, và
-                tutorials riêng cho developer Việt Nam.
+                Sau khi sử dụng và đóng góp cho dự án OpenChamber (open-source), 
+                chúng tôi nhận ra đây là công cụ AI tốt nhất cho doanh nghiệp - 
+                nhưng việc cài đặt và tùy chỉnh vẫn cần kỹ thuật.
+              </p>
+              <p>
+                <span className="text-[#F1ECEC] font-semibold">OpenChamber.vn</span> ra đời 
+                để giúp mọi doanh nghiệp tiếp cận AI một cách dễ dàng, an toàn và tiết kiệm.
               </p>
             </div>
           </div>
         </section>
 
-        {/* Mission Section */}
+        {/* Trust Signals Section */}
         <section className="py-12 md:py-16">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-2xl md:text-3xl font-bold mb-6">Sứ mệnh</h2>
-            <p className="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
-              Giúp developer Việt Nam tiếp cận AI coding hiệu quả nhất, hoàn
-              toàn miễn phí và bằng tiếng Việt.
-            </p>
+          <div className="container mx-auto px-4">
+            <h2 className="text-2xl md:text-3xl font-bold mb-8 md:mb-12 text-center">
+              Tại sao chọn chúng tôi?
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 max-w-5xl mx-auto">
+              {trustSignals.map((item, index) => {
+                const Icon = item.icon;
+                return (
+                  <Card
+                    key={index}
+                    className="bg-[#111] border-white/10 hover:border-zinc-600 transition-all"
+                  >
+                    <CardContent className="p-6 text-center">
+                      <Icon className="w-10 h-10 mx-auto mb-4 text-[#F1ECEC]" />
+                      <h3 className="text-lg font-semibold mb-2">{item.title}</h3>
+                      <p className="text-gray-400 text-sm">{item.description}</p>
+                    </CardContent>
+                  </Card>
+                );
+              })}
+            </div>
           </div>
         </section>
 
-        {/* Values Section */}
+        {/* Case Studies Section */}
         <section className="py-12 md:py-16 bg-[#080808]">
           <div className="container mx-auto px-4">
             <h2 className="text-2xl md:text-3xl font-bold mb-8 md:mb-12 text-center">
-              Giá trị cốt lõi
+              Case Studies
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 max-w-5xl mx-auto">
-              {values.map((value, index) => (
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 max-w-5xl mx-auto">
+              {caseStudies.map((study, index) => (
                 <Card
                   key={index}
                   className="bg-[#111] border-white/10 hover:border-zinc-600 transition-all"
                 >
-                  <CardContent className="p-6 text-center">
-                    <span className="text-4xl mb-4 block">{value.icon}</span>
-                    <h3 className="text-lg font-semibold mb-2">{value.title}</h3>
-                    <p className="text-gray-400 text-sm">{value.description}</p>
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 rounded-lg bg-[#F1ECEC]/10 flex items-center justify-center">
+                        <TrendingUp className="w-5 h-5 text-[#F1ECEC]" />
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-[#F1ECEC]">{study.name}</h3>
+                        <p className="text-xs text-gray-500">{study.industry}</p>
+                      </div>
+                    </div>
+                    <p className="text-gray-400 text-sm">{study.result}</p>
                   </CardContent>
                 </Card>
               ))}
@@ -118,60 +188,65 @@ export default function VeChungToiPage() {
           </div>
         </section>
 
-        {/* Stats Section */}
+        {/* Values Section */}
         <section className="py-12 md:py-16">
           <div className="container mx-auto px-4">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-4xl mx-auto">
-              {stats.map((stat, index) => {
-                const Icon = stat.icon;
+            <h2 className="text-2xl md:text-3xl font-bold mb-8 md:mb-12 text-center">
+              Giá trị cốt lõi
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 max-w-4xl mx-auto">
+              {values.map((value, index) => {
+                const Icon = value.icon;
                 return (
-                  <div
+                  <Card
                     key={index}
-                    className="text-center p-6 rounded-xl bg-white/5 border border-white/10"
+                    className="bg-[#111] border-white/10 hover:border-zinc-600 transition-all"
                   >
-                    <Icon className="w-8 h-8 mx-auto mb-3 text-[#F1ECEC]" />
-                    <div className="text-3xl md:text-4xl font-bold text-white mb-1">
-                      {stat.value}
-                    </div>
-                    <div className="text-sm text-gray-400">{stat.label}</div>
-                  </div>
+                    <CardContent className="p-6 text-center">
+                      <Icon className="w-10 h-10 mx-auto mb-4 text-[#F1ECEC]" />
+                      <h3 className="text-lg font-semibold mb-2">{value.title}</h3>
+                      <p className="text-gray-400 text-sm">{value.description}</p>
+                    </CardContent>
+                  </Card>
                 );
               })}
             </div>
           </div>
         </section>
 
-        {/* Founder Section */}
+        {/* Tech Partners Section */}
         <section className="py-12 md:py-16 bg-[#080808]">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-2xl md:text-3xl font-bold mb-8">Founder</h2>
-            <div className="max-w-sm mx-auto">
-              <div className="w-24 h-24 md:w-32 md:h-32 rounded-full bg-gradient-to-br from-zinc-700 to-zinc-800 border border-zinc-600 mx-auto mb-4 flex items-center justify-center">
-                <span className="text-4xl md:text-5xl">👨‍💻</span>
-              </div>
-              <h3 className="text-xl md:text-2xl font-semibold mb-2">
-                Nguyen Ngo Thuong
-              </h3>
-              <p className="text-gray-400 mb-4">Founder & Maintainer</p>
-              <div className="flex justify-center gap-4">
-                <Link
-                  href="https://github.com/nguyenngothuong"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-gray-400 hover:text-white transition-colors"
-                  aria-label="GitHub"
+            <h2 className="text-2xl md:text-3xl font-bold mb-8 md:mb-12">
+              Đối tác & Chứng nhận
+            </h2>
+            <div className="flex flex-wrap justify-center gap-4 md:gap-6">
+              {techPartners.map((partner, index) => (
+                <div
+                  key={index}
+                  className="px-6 py-3 rounded-lg bg-white/5 border border-white/10"
                 >
-                  <Github className="w-6 h-6" />
-                </Link>
-                <Link
-                  href="https://www.youtube.com/@nguyenngothuong"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-gray-400 hover:text-red-500 transition-colors"
-                  aria-label="YouTube"
-                >
-                  <Youtube className="w-6 h-6" />
-                </Link>
+                  <span className="text-gray-300 font-medium">{partner.name}</span>
+                  {partner.type && (
+                    <span className="text-gray-500 text-sm ml-1">{partner.type}</span>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Contact Info Section */}
+        <section className="py-12 md:py-16">
+          <div className="container mx-auto px-4">
+            <div className="max-w-2xl mx-auto text-center">
+              <h2 className="text-2xl md:text-3xl font-bold mb-6">
+                Liên hệ với chúng tôi
+              </h2>
+              <div className="space-y-3 text-gray-400 mb-8">
+                <p>Zalo: OpenChamber.vn</p>
+                <p>Email: contact@openchamber.vn</p>
+                <p>Địa chỉ: TP. Hồ Chí Minh, Việt Nam</p>
               </div>
             </div>
           </div>
@@ -182,10 +257,10 @@ export default function VeChungToiPage() {
           <div className="container mx-auto px-4">
             <div className="max-w-2xl mx-auto text-center p-8 md:p-12 bg-white/5 rounded-2xl border border-white/10">
               <h2 className="text-2xl md:text-3xl font-bold mb-4">
-                Tham gia cùng chúng tôi
+                Hãy liên hệ để được tư vấn
               </h2>
               <p className="text-gray-400 mb-8">
-                Bạn muốn đóng góp? Viết bài, chia sẻ config, hoặc dịch docs?
+                Chúng tôi sẵn sàng giúp bạn bắt đầu với AI một cách dễ dàng
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button
@@ -193,13 +268,9 @@ export default function VeChungToiPage() {
                   size="lg"
                   className="bg-[#F1ECEC] hover:bg-white text-zinc-900 font-semibold"
                 >
-                  <Link
-                    href="https://www.facebook.com/groups/opencode.io.vn"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <Facebook className="w-5 h-5 mr-2" />
-                    Tham gia Facebook Group
+                  <Link href="/lien-he">
+                    <MessageCircle className="w-5 h-5 mr-2" />
+                    Liên hệ tư vấn
                   </Link>
                 </Button>
                 <Button
@@ -208,13 +279,9 @@ export default function VeChungToiPage() {
                   variant="outline"
                   className="border-white/20 hover:bg-white/10"
                 >
-                  <Link
-                    href="https://github.com/anomalyco/opencode"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <Github className="w-5 h-5 mr-2" />
-                    Xem GitHub
+                  <Link href="/dich-vu">
+                    <Workflow className="w-5 h-5 mr-2" />
+                    Xem dịch vụ
                   </Link>
                 </Button>
               </div>

@@ -2,10 +2,12 @@ import { Metadata } from "next";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
+import { PainPoints } from "@/components/sections/PainPoints";
 import { Features } from "@/components/sections/Features";
-import { QuickStart } from "@/components/sections/QuickStart";
-import { Integrations } from "@/components/sections/Integrations";
-import { Community } from "@/components/sections/Community";
+import { ComparisonTable } from "@/components/sections/ComparisonTable";
+import { HowItWorks } from "@/components/sections/HowItWorks";
+import { FAQSection } from "@/components/sections/FAQSection";
+import { FinalCTA } from "@/components/sections/FinalCTA";
 import { FAQJsonLd } from "@/components/seo/JsonLd";
 import { siteConfig } from "@/lib/seo-config";
 
@@ -63,10 +65,12 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <PainPoints />
         <Features />
-        <QuickStart />
-        <Integrations />
-        <Community />
+        <ComparisonTable />
+        <HowItWorks />
+        <FAQSection />
+        <FinalCTA />
       </main>
       <Footer />
     </div>
